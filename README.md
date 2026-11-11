@@ -1,8 +1,8 @@
 ## Jerry Vrabel
 
-Developer in Chicago. I build software that helps people follow through on what they set out to do, using positive reinforcement instead of guilt.
+Full-stack developer in Chicago. I build and ship web apps in TypeScript and Python on Cloudflare Workers, with strict types, tests that run in CI on desktop, Android and iPhone, and accessibility checked on every change.
 
-Before this I was a recruiter at ThoughtWorks, where I worked alongside Martin Fowler. I took computer science coursework and now build full-stack apps in TypeScript and Python.
+Before this I was a recruiter at ThoughtWorks, where I worked alongside Martin Fowler. I took computer science coursework and moved from hiring developers to being one.
 
 ## Projects
 
