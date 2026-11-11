@@ -6,6 +6,9 @@ Before this I was a recruiter at ThoughtWorks, where I worked alongside Martin F
 
 ## Projects
 
+**[Allegedly & Sons](https://github.com/jerry-vrabel-development/allegedly-and-sons)** · [visit the shop](https://allegedlyandsons.com)
+A comedy shop that sells ordinary objects with outrageous backstories, built as a real store. Strict TypeScript on Cloudflare Workers and D1, Stripe Checkout with signed webhooks, a private analytics dashboard behind Cloudflare Access, and an A/B test with a stopping rule. More than 900 tests at 100% coverage, with browser and accessibility tests in CI on desktop, Android and iPhone, and a design note for every major decision.
+
 **[Quest Log](https://github.com/jerry-vrabel-development/quest-log)** · [try the demo](https://quest-log.forwardslash.workers.dev/?demo)
 An ADHD-friendly task app built on behavior design: tiny first steps, variable rewards, nothing ever punished. Strict TypeScript PWA on Cloudflare Workers (D1, KV, R2) with end-to-end encrypted sync, push reminders, and a Claude connector (MCP server behind OAuth 2.1). Vitest and Playwright tests run in CI on desktop, Android and iPhone.
 
