@@ -1,8 +1,8 @@
 ## Jerry Vrabel
 
-Full-stack developer in Chicago with 20+ years in tech. I build and ship web apps in TypeScript and Python on Cloudflare Workers, with strict types, tests that run in CI on desktop, Android and iPhone, and accessibility checked on every change.
+Senior full-stack developer in Chicago. I build and ship web apps in TypeScript and Python, with whichever frontend fits the job: React, Svelte and SvelteKit, or plain TypeScript. My recent work runs on Cloudflare Workers, with strict types, tests that run in CI on desktop, Android and iPhone, and accessibility checked on every change.
 
-Most recently I was a Senior Software Engineer on VA.gov, working across teams in React, PHP, Python, Storybook and Drupal and running code reviews and agile ceremonies. Before that I built full-stack React apps at Forwardslash Development, including VetRec, a product finder for Science Diet. Earlier I was a recruiter at ThoughtWorks, where I worked alongside Martin Fowler. My professional work has been on and leading teams; the projects below are solo.
+Most recently I was a Senior Software Engineer on VA.gov, working across teams on frontend and backend code (React, Storybook, PHP, Python) and content management systems, and running code reviews and agile ceremonies. Before that I built full-stack web apps at Forwardslash Development, including VetRec, a product finder for Science Diet. Earlier I was a recruiter at ThoughtWorks, where I worked alongside Martin Fowler. I've led teams professionally; the projects below are solo.
 
 ## Projects
 
